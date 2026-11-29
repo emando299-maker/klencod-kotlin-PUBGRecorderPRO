@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:orientation="vertical" android:padding="16dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="معرض الفيديوهات" android:textColor="@color/red" android:textSize="22sp" android:textStyle="bold" />
+    <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="40dp" android:gravity="center" android:text="لا توجد تسجيلات بعد"
+        android:textColor="@color/muted" android:visibility="gone" />
+    <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:layout_marginTop="12dp" android:divider="@android:color/transparent" android:dividerHeight="12dp" />
+</LinearLayout>

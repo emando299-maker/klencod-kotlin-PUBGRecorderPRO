@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="wrap_content" android:layout_height="wrap_content"
+    android:layoutDirection="ltr">
+    <LinearLayout android:id="@+id/panel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:background="@drawable/bg_float" android:gravity="center_vertical"
+        android:orientation="horizontal" android:padding="8dp">
+        <View android:id="@+id/dot" android:layout_width="10dp" android:layout_height="10dp"
+            android:layout_marginStart="6dp" android:layout_marginEnd="6dp" android:background="@drawable/dot_idle" />
+        <TextView android:id="@+id/timer" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:minWidth="52dp" android:text="00:00" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold" />
+        <TextView android:id="@+id/btnRec" android:layout_width="40dp" android:layout_height="40dp"
+            android:gravity="center" android:text="●" android:textColor="#FF1744" android:textSize="20sp" />
+        <TextView android:id="@+id/btnPause" android:layout_width="40dp" android:layout_height="40dp"
+            android:gravity="center" android:text="❚❚" android:textColor="#FFFFFF" android:textSize="16sp" android:visibility="gone" />
+        <TextView android:id="@+id/btnHide" android:layout_width="40dp" android:layout_height="40dp"
+            android:gravity="center" android:text="—" android:textColor="#9A9AA5" android:textSize="18sp" />
+    </LinearLayout>
+    <TextView android:id="@+id/mini" android:layout_width="36dp" android:layout_height="36dp"
+        android:background="@drawable/bg_float" android:gravity="center" android:text="●"
+        android:textColor="#FF1744" android:textSize="16sp" android:visibility="gone" />
+</FrameLayout>

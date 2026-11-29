@@ -1,0 +1,8 @@
+<resources>
+    <color name="bg">#0A0A0C</color>
+    <color name="panel">#16161A</color>
+    <color name="red">#FF1744</color>
+    <color name="red_dark">#B0102E</color>
+    <color name="text">#EEEEEE</color>
+    <color name="muted">#9A9AA5</color>
+</resources>
